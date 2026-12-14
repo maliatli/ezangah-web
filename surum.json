@@ -1,0 +1,12 @@
+{
+  "android": {
+    "latest": "1.0.0",
+    "minimum": "1.0.0",
+    "store": "https://play.google.com/store/apps/details?id=com.ezangah.app"
+  },
+  "ios": {
+    "latest": "1.0.0",
+    "minimum": "1.0.0",
+    "store": ""
+  }
+}
